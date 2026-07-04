@@ -1,4 +1,13 @@
 # 🏠 House Price Prediction using Machine Learning
+# 🏠 House Price Prediction using Machine Learning
+
+## Internship Information
+
+- **Intern Name:** Abhinaya C
+- **Intern ID:** CITS6459
+- **Company:** CODTECH IT Solutions
+- **Domain:** Artificial Intelligence
+
 
 ## 📌 Project Overview
 
